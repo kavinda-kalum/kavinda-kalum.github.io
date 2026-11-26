@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavinda Kalum — Web &amp; Mobile Developer, UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Kavinda Kalum, IT undergraduate at SLIIT and web and mobile developer and UI/UX designer based in Kandy, Sri Lanka." />
+  <meta property="og:title" content="Kavinda Kalum — Web &amp; Mobile Developer, UI/UX Designer" />
+  <meta property="og:description" content="Web and mobile apps with clean, user-focused interfaces." />
+  <meta property="og:image" content="https://kavinda-kalum.github.io/assets/img/kavinda.png" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='18' fill='%23e11d2a'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Reusable icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1.5c.6 5.6 4.9 9.9 10.5 10.5-5.6.6-9.9 4.9-10.5 10.5C11.4 16.9 7.1 12.6 1.5 12 7.1 11.4 11.4 7.1 12 1.5z" fill="currentColor"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-plan" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6M9 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1zM14 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 10l-2 2 2 2M14 10l2 2-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="about">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <p class="hero__backdrop" aria-hidden="true">PORTFOLIO</p>
+    <picture><source srcset="assets/img/kavinda.webp" type="image/webp" /><img class="hero__photo" src="assets/img/kavinda.png" alt="Portrait of Kavinda Kalum" width="620" height="645" /></picture>
+    <div class="hero__fade" aria-hidden="true"></div>
+
+    <nav class="nav container" aria-label="Main">
+      <a href="#about" class="brand">
+        <span class="brand__name">KAVINDA KALUM</span>
+        <span class="brand__role">WEB &amp; MOBILE DEVELOPER</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="is-active">ABOUT</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#education">EDUCATION</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <a href="#contact" class="nav__status">OPEN TO INTERNSHIPS <svg class="icon spin" width="14" height="14"><use href="#i-spark"/></svg></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </nav>
+
+    <div class="hero__body container">
+      <div class="intro reveal">
+        <p class="intro__hello">Hello, I'm</p>
+        <h1 class="intro__name">KAVINDA<br />KALUM</h1>
+        <p class="intro__role">WEB AND MOBILE DEVELOPER,<br />UI/UX DESIGNER</p>
+        <p class="intro__bio">IT undergraduate at SLIIT who builds web and mobile apps and designs clean, user-focused interfaces.</p>
+        <p class="intro__loc"><svg class="icon red" width="16" height="16"><use href="#i-pin"/></svg> KANDY, SRI LANKA</p>
+        <div class="intro__ctas">
+          <a href="#projects" class="btn btn--primary">VIEW PROJECTS <svg class="icon" width="16" height="16"><use href="#i-arrow"/></svg></a>
+          <a href="assets/Kavinda-Kalum-CV.pdf" class="btn btn--outline" download>DOWNLOAD CV</a>
+        </div>
+      </div>
+
+      <aside class="highlights reveal">
+        <div class="tagline">
+          <span class="tagline__circle"><svg class="icon" width="18" height="18"><use href="#i-spark"/></svg></span>
+          <p>Turning ideas into fast,<br />user-focused web apps.</p>
+        </div>
+        <dl class="stats">
+          <div class="stat"><dt>3rd</dt><dd>YEAR OF BSC (HONS)<br />INFORMATION TECH</dd></div>
+          <div class="stat"><dt>5+</dt><dd>PROJECTS<br />BUILT</dd></div>
+          <div class="stat"><dt>2</dt><dd>INDUSTRY<br />CERTIFICATIONS</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="open-to">
+      <span class="open-to__label">OPEN TO INTERNSHIPS IN</span>
+      <span class="chip">Software Engineering</span>
+      <span class="chip">QA</span>
+      <span class="chip">UI/UX Design</span>
+      <span class="chip">Full Stack Web</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects container" id="projects">
+      <div class="section-head reveal">
+        <h2 class="h2">SELECTED PROJECTS</h2>
+        <span class="section-head__rule"></span>
+        <a class="link-arrow" href="https://github.com/kavinda-kalum" target="_blank" rel="noopener">VIEW ALL ON GITHUB <svg class="icon" width="20" height="20"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="cards">
+        <!-- 01 Placement portal -->
+        <article class="card reveal">
+          <a class="card__thumb thumb-portal" href="https://github.com/kavinda-kalum" target="_blank" rel="noopener" aria-label="Student Placement Portal on GitHub">
+            <div class="tp-bar"><i class="r"></i><i></i><i></i></div>
+            <div class="tp-side">
+              <b>PlaceHub</b>
+              <i class="on"></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="tp-main">
+              <div class="tp-head"><div><b>Placement Portal</b><small>Welcome back, Admin</small></div><span class="tp-avatar"></span></div>
+              <div class="tp-stats">
+                <div><b class="red">128</b><small>Students</small></div>
+                <div><b>42</b><small>Companies</small></div>
+                <div><b>17</b><small>Offers</small></div>
+              </div>
+              <div class="tp-row"><i style="width:60px"></i><i class="m"></i><i class="pill red"></i></div>
+              <div class="tp-row"><i style="width:97px"></i><i class="m"></i><i class="pill"></i></div>
+              <div class="tp-row"><i style="width:84px"></i><i class="m"></i><i class="pill red"></i></div>
+              <div class="tp-row"><i style="width:71px"></i><i class="m"></i><i class="pill"></i></div>
+            </div>
+          </a>
+          <div class="card__meta">
+            <span class="card__num">01</span>
+            <div class="card__title"><h3>STUDENT PLACEMENT PORTAL</h3><p>FULL STACK WEB APP</p></div>
+            <a class="card__go" href="https://github.com/kavinda-kalum" target="_blank" rel="noopener" aria-label="Open project"><svg class="icon" width="22" height="22"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="card__desc">Role-based portal for students, companies and admins with secure JWT authentication, built in two versions: MERN and PHP/MySQL.</p>
+          <ul class="tags"><li>MERN</li><li>PHP / MYSQL</li><li>JWT AUTH</li></ul>
+        </article>
+
+        <!-- 02 Particle sphere -->
+        <article class="card reveal">
+          <a class="card__thumb thumb-sphere" href="https://github.com/kavinda-kalum" target="_blank" rel="noopener" aria-label="Hand-Gesture Particle Sphere on GitHub">
+            <span class="ts-glow"></span>
+            <canvas class="ts-canvas" id="sphere" aria-hidden="true"></canvas>
+            <span class="ts-track">TRACKING · HAND DETECTED</span>
+            <span class="ts-fps" id="fps">60 FPS</span>
+            <span class="ts-pill">Pinch to scale &nbsp;·&nbsp; Swipe to rotate</span>
+          </a>
+          <div class="card__meta">
+            <span class="card__num">02</span>
+            <div class="card__title"><h3>HAND-GESTURE PARTICLE SPHERE</h3><p>INTERACTIVE 3D · CREATIVE CODING</p></div>
+            <a class="card__go" href="https://github.com/kavinda-kalum" target="_blank" rel="noopener" aria-label="Open project"><svg class="icon" width="22" height="22"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="card__desc">A 3D particle sphere you control with your hand in real time, using webcam hand tracking to rotate, scale and scatter particles.</p>
+          <ul class="tags"><li>THREE.JS</li><li>MEDIAPIPE</li><li>JAVASCRIPT</li></ul>
+        </article>
+
+        <!-- 03 Streamflix -->
+        <article class="card reveal">
+          <a class="card__thumb thumb-stream" href="https://www.figma.com/proto/pLsmckdDQWM0EL9ZwOAR3u/movie-Ui--Copy-?node-id=1-15&amp;p=f&amp;t=1lQWii5DM5er4LxN-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener" aria-label="Streamflix UI Figma prototype">
+            <span class="sf-hero"></span>
+            <span class="sf-logo">STREAMFLIX</span>
+            <span class="sf-nav"><i>Home</i><i>Movies</i><i>Series</i><i>My List</i></span>
+            <span class="sf-title">THE LAST<br />HORIZON</span>
+            <span class="sf-sub">Sci-fi · 2h 12m · 4K</span>
+            <span class="sf-btns"><i class="play">▶&nbsp;&nbsp;PLAY</i><i>+&nbsp;&nbsp;MY LIST</i></span>
+            <span class="sf-trend">Trending Now</span>
+            <span class="sf-posters"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i></span>
+            <span class="sf-phone">
+              <i class="sf-phone__hero"></i>
+              <b>STREAMFLIX</b>
+              <span class="sf-phone__grid"><i></i><i class="r"></i><i></i><i class="r"></i><i class="d"></i><i class="d"></i></span>
+              <i class="sf-phone__bar"></i>
+            </span>
+          </a>
+          <div class="card__meta">
+            <span class="card__num">03</span>
+            <div class="card__title"><h3>STREAMFLIX UI</h3><p>UI/UX DESIGN · WEB &amp; MOBILE</p></div>
+            <a class="card__go" href="https://www.figma.com/proto/pLsmckdDQWM0EL9ZwOAR3u/movie-Ui--Copy-?node-id=1-15&amp;p=f&amp;t=1lQWii5DM5er4LxN-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener" aria-label="Open Streamflix prototype"><svg class="icon" width="22" height="22"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="card__desc">A streaming-platform interface designed in Figma for web and mobile, with a dark cinematic look and clear content browsing.</p>
+          <ul class="tags"><li>FIGMA</li><li>WEB</li><li>MOBILE</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT: EDUCATION / PROCESS / QUOTE ============ -->
+    <section class="about" id="education">
+      <div class="about__col about__edu reveal">
+        <h2 class="h2">EDUCATION &amp; SKILLS</h2>
+
+        <h3 class="eyebrow">EDUCATION</h3>
+        <div class="item">
+          <div><p class="item__title">BSc (Hons) Information Technology</p><p class="item__sub">SLIIT · Kandy Campus</p></div>
+          <span class="item__date">2024 – 2028</span>
+        </div>
+
+        <h3 class="eyebrow eyebrow--gap">CERTIFICATIONS</h3>
+        <div class="item">
+          <div><p class="item__title">MongoDB Data Modeling Path</p><p class="item__sub">MongoDB</p></div>
+          <span class="item__date">2026</span>
+        </div>
+        <div class="item">
+          <div><p class="item__title">DaVinci Resolve 20 Certified User</p><p class="item__sub">Blackmagic Design</p></div>
+          <span class="item__date">2026</span>
+        </div>
+
+        <hr class="divider" />
+
+        <h3 class="eyebrow" id="skills">SKILLS</h3>
+        <ul class="tags tags--wrap">
+          <li>REACT</li><li>NODE.JS</li><li>EXPRESS.JS</li><li>MONGODB</li><li>MYSQL</li>
+          <li>JAVA</li><li>PYTHON</li><li>PHP</li><li>GIT / GITHUB</li><li>DOCKER</li>
+          <li>POSTMAN</li><li>FIGMA</li>
+        </ul>
+      </div>
+
+      <div class="about__col about__process reveal">
+        <h2 class="h2">HOW I WORK</h2>
+        <ol class="steps">
+          <li class="step"><span class="step__num">01</span><span class="step__icon"><svg class="icon" width="20" height="20"><use href="#i-search"/></svg></span><div><h4>DISCOVER</h4><p>Understand the goals, users and requirements.</p></div></li>
+          <li class="step"><span class="step__num">02</span><span class="step__icon"><svg class="icon" width="20" height="20"><use href="#i-plan"/></svg></span><div><h4>PLAN</h4><p>Map features, data models and architecture.</p></div></li>
+          <li class="step"><span class="step__num">03</span><span class="step__icon"><svg class="icon" width="20" height="20"><use href="#i-pen"/></svg></span><div><h4>DESIGN</h4><p>Wireframe and prototype clean UI in Figma.</p></div></li>
+          <li class="step"><span class="step__num">04</span><span class="step__icon"><svg class="icon" width="20" height="20"><use href="#i-code"/></svg></span><div><h4>DEVELOP</h4><p>Build responsive, tested full stack features.</p></div></li>
+          <li class="step"><span class="step__num">05</span><span class="step__icon"><svg class="icon" width="20" height="20"><use href="#i-send"/></svg></span><div><h4>DEPLOY</h4><p>Ship with Git and Docker, then iterate.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="about__quote">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>Good software isn't just code that runs. It's an experience that works for people.</blockquote>
+        <p class="quote__sign">Kavinda</p>
+        <p class="quote__cta">LET'S BUILD<br />SOMETHING GREAT<br />TOGETHER.</p>
+        <svg class="icon" width="16" height="16"><use href="#i-spark"/></svg>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__cta reveal">
+        <h2 class="contact__title">LET'S WORK<br />TOGETHER <svg class="icon red" width="22" height="22"><use href="#i-spark"/></svg></h2>
+        <p>I'm currently open to Software Engineering, QA, UI/UX Design and Full Stack Web internships. Let's build something useful together.</p>
+        <a href="mailto:kavindakalum27@gmail.com" class="btn btn--primary">GET IN TOUCH <svg class="icon" width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <ul class="contact__list reveal">
+        <li><a href="mailto:kavindakalum27@gmail.com"><span class="ring"><svg class="icon red" width="20" height="20"><use href="#i-mail"/></svg></span><span><small>EMAIL</small>kavindakalum27@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/KavindaKalum" target="_blank" rel="noopener"><span class="ring"><svg class="icon red" width="20" height="20"><use href="#i-linkedin"/></svg></span><span><small>LINKEDIN</small>linkedin.com/in/KavindaKalum</span></a></li>
+        <li><a href="tel:+94740210724"><span class="ring"><svg class="icon red" width="20" height="20"><use href="#i-phone"/></svg></span><span><small>PHONE</small>+94 74 021 0724</span></a></li>
+        <li><div><span class="ring"><svg class="icon red" width="20" height="20"><use href="#i-pin"/></svg></span><span><small>LOCATION</small>Kandy, Sri Lanka</span></div></li>
+      </ul>
+
+      <div class="code-card reveal">
+        <div class="code-card__bar"><i class="r"></i><i></i><i></i><span>kavinda.js</span></div>
+<pre class="code-card__body" id="codeBody"><code><span class="k">const</span> kavinda = {
+  <span class="p">role</span>: <span class="s">"Web &amp; Mobile Developer"</span>,
+  <span class="p">stack</span>: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>, <span class="s">"MongoDB"</span>],
+  <span class="p">design</span>: <span class="s">"Figma"</span>,
+  <span class="p">based</span>: <span class="s">"Kandy, Sri Lanka"</span>,
+  <span class="p">openTo</span>: [<span class="s">"SE"</span>, <span class="s">"QA"</span>, <span class="s">"UI/UX"</span>, <span class="s">"Full Stack"</span>],
+  <span class="p">available</span>: <span class="k">true</span>,
+};
+
+kavinda.<span class="f">say</span>(<span class="s">"Let's connect! 👋"</span>);<span class="caret"></span></code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Kavinda Kalum. Designed in Figma, built with HTML, CSS &amp; JavaScript.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/kavinda-kalum" target="_blank" rel="noopener">GITHUB</a>
+      <a href="https://www.linkedin.com/in/KavindaKalum" target="_blank" rel="noopener">LINKEDIN</a>
+      <a href="mailto:kavindakalum27@gmail.com">EMAIL</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
