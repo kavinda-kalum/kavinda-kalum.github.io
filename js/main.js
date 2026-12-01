@@ -43,8 +43,12 @@
   setActive();
 
   /* ---------- Reveal on scroll ---------- */
+  // When GSAP has loaded, js/animations.js handles the reveals instead
+  const useGsap = !!(window.gsap && window.ScrollTrigger) && !reduceMotion;
   const reveals = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduceMotion) {
+  if (useGsap) {
+    /* handled in animations.js */
+  } else if ("IntersectionObserver" in window && !reduceMotion) {
     const io = new IntersectionObserver(
       (entries) => entries.forEach((en) => {
         if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }

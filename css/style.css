@@ -516,6 +516,11 @@ button { font: inherit; }
    ========================================================= */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
 .js .reveal.is-in { opacity: 1; transform: none; }
+/* GSAP (js/animations.js) takes over the reveals when it loads */
+.gsap .reveal { transition: none; }
+.gsap-loading .hero__glow, .gsap-loading .hero__backdrop, .gsap-loading .hero__photo,
+.gsap-loading .nav, .gsap-loading .open-to { visibility: hidden; }
+.code-line { display: inline-block; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
